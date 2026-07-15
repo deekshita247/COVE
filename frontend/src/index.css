@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { scroll-behavior: smooth; }
+body { @apply text-ink bg-cream; }
+h1, h2, h3, .font-heading { @apply font-serif; }
+
+.topo-overlay {
+  background-image:
+    repeating-radial-gradient(circle at 30% 30%, transparent 0, transparent 40px, rgba(199,162,71,0.5) 41px, transparent 42px),
+    repeating-radial-gradient(circle at 75% 65%, transparent 0, transparent 60px, rgba(199,162,71,0.4) 61px, transparent 62px);
+  opacity: 0.06;
+}
+
+.gold-glow {
+  background: radial-gradient(circle, rgba(199,162,71,0.35) 0%, rgba(199,162,71,0) 70%);
+}
+
+.app-bg {
+  background-color: #06101D;
+  background-image:
+    radial-gradient(ellipse 80% 50% at 20% 0%, rgba(199,162,71,0.05) 0%, transparent 60%),
+    radial-gradient(ellipse 60% 40% at 90% 20%, rgba(255,255,255,0.04) 0%, transparent 60%),
+    linear-gradient(135deg, #06101D 0%, #0B1B33 45%, #081422 100%);
+}
+
+.app-bg::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.05;
+  background-image: repeating-linear-gradient(
+    115deg,
+    rgba(255,255,255,0.5) 0px,
+    rgba(255,255,255,0.5) 1px,
+    transparent 1px,
+    transparent 26px
+  );
+}
